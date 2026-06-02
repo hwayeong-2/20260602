@@ -18,3 +18,4 @@ plt.xlabel('Year')
 plt.ylabel('Number of accidents')
 plt.title('연도별 교통사고통계')
 plt.show()
+#1
